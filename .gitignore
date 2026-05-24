@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+
+# Claude Code
+.claude/
+
+# Source patient data – keep off version control
+data/
+
+# Node dependencies
+client/node_modules/
+server/node_modules/
+
+# Office temp files (~$filename)
+~$*
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
